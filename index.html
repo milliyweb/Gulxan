@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gulxan</title>
+    <meta name="description" content="Gulxan restorani: tandir va mangalda pishirilgan milliy taomlar, menyu varag'i, oshpazlar, stol band qilish va yetkazib berish.">
+    <meta name="theme-color" content="#0f0716">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gulxan">
+    <meta property="og:locale" content="uz_UZ">
+    <meta property="og:title" content="Gulxan">
+    <meta property="og:description" content="Gulxan restorani: tandir va mangalda pishirilgan milliy taomlar, menyu varag'i, oshpazlar, stol band qilish va yetkazib berish.">
+    <meta property="og:url" content="https://github.com/milliyweb/Gulxan.git">
+    <meta property="og:image" content="https://github.com/milliyweb/Gulxan.gitimgs/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="rasm">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gulxan">
+    <meta name="twitter:description" content="Gulxan restorani: tandir va mangalda pishirilgan milliy taomlar, menyu varag'i, oshpazlar, stol band qilish va yetkazib berish.">
+    <meta name="twitter:image" content="https://github.com/milliyweb/Gulxan.gitimgs/og-image.png">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap&subset=latin-ext" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/icon.png">
+  </head>
+  <body>
+    <div class="progress"><span id="progressFill"></span></div>
+    <div id="loader">
+      <div class="curtain left"></div>
+      <div class="curtain right"></div>
+      <div class="loader-box">
+        <div class="loader-brand"><i class="fa-solid fa-fire-flame-curved"></i><span>Gulxan</span></div>
+        <div class="percent"></div>
+        <div class="loading-text"><i class="fa-solid fa-spinner fa-spin"></i> Yuklanmoqda...</div>
+      </div>
+      <button class="skip" onclick="finishLoading()">O'tkazib yuborish <i class="fa-solid fa-forward"></i></button>
+    </div>
+    <header id="header">
+      <a href="#hero" class="logo"><i class="fa-solid fa-fire-flame-curved"></i><span>Gulxan</span></a>
+      <nav id="nav">
+        <a href="#taomlar" onclick="toggleMenu('nav')">Taomlar</a>
+        <a href="#menyu" onclick="toggleMenu('nav')">Menyu</a>
+        <a href="#oshpazlar" onclick="toggleMenu('nav')">Oshpazlar</a>
+        <a href="#fikrlar" onclick="toggleMenu('nav')">Fikrlar</a>
+        <a href="#bron" onclick="toggleMenu('nav')">Bron</a>
+        <a href="#aloqa" onclick="toggleMenu('nav')">Aloqa</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="cart-btn" onclick="toggleMenu('cart')">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <span id="cartCount">0</span>
+        </button>
+        <button type="button" class="burger" onclick="toggleMenu('nav')"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+    <main>
+      <section id="hero">
+        <div class="embers" aria-hidden="true">
+          <span class="ember" style="--x: 6%; --s: 6px; --d: 7s; --t: -1s;"></span>
+          <span class="ember" style="--x: 14%; --s: 4px; --d: 9s; --t: -4s;"></span>
+          <span class="ember" style="--x: 22%; --s: 8px; --d: 11s; --t: -7s;"></span>
+          <span class="ember" style="--x: 30%; --s: 5px; --d: 8s; --t: -2s;"></span>
+          <span class="ember" style="--x: 38%; --s: 6px; --d: 10s; --t: -6s;"></span>
+          <span class="ember" style="--x: 46%; --s: 4px; --d: 7s; --t: -3s;"></span>
+          <span class="ember" style="--x: 54%; --s: 7px; --d: 12s; --t: -9s;"></span>
+          <span class="ember" style="--x: 62%; --s: 5px; --d: 9s; --t: -5s;"></span>
+          <span class="ember" style="--x: 70%; --s: 6px; --d: 8s; --t: -8s;"></span>
+          <span class="ember" style="--x: 78%; --s: 4px; --d: 11s; --t: -2s;"></span>
+          <span class="ember" style="--x: 86%; --s: 8px; --d: 10s; --t: -10s;"></span>
+          <span class="ember" style="--x: 94%; --s: 5px; --d: 7s; --t: -4s;"></span>
+          <span class="ember" style="--x: 18%; --s: 7px; --d: 12s; --t: -11s;"></span>
+          <span class="ember" style="--x: 66%; --s: 4px; --d: 9s; --t: -6s;"></span>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-content">
+            <span class="pill">Gulxan</span>
+            <h1><span class="grad">Olovda</span> pishgan haqiqiy <span class="outline">mazza</span></h1>
+            <p>Tandir va mangalda pishirilgan milliy taomlarimiz issiq qozon taftini va samimiy davra muhitini birlashtiradi.</p>
+            <div class="hero-buttons">
+              <a href="#taomlar" class="btn-primary">Taomlarni ko'rish</a>
+              <a href="#bron" class="btn-secondary">Stol band qilish</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong>25+ taom</strong>
+                <span>Menyu tanlovi</span>
+              </div>
+              <div class="hero-stat">
+                <strong>12 yillik tajriba</strong>
+                <span>Oshpazlik maktabi</span>
+              </div>
+              <div class="hero-stat">
+                <strong>4.9 reyting</strong>
+                <span>Mehmonlar bahosi</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <span class="steam" style="left: 30%; animation-delay: 0s;"></span>
+            <span class="steam" style="left: 50%; animation-delay: 2.3s;"></span>
+            <span class="steam" style="left: 68%; animation-delay: 4.6s;"></span>
+            <div class="hero-ring">
+              <div class="hero-media">
+                <img src="imgs/hero.jpg" alt="rasm" onerror="this.remove()">
+              </div>
+            </div>
+            <div class="sticker s-1"><i class="fa-solid fa-fire-flame-curved"></i><span>Yangi pishdi</span></div>
+            <div class="sticker s-2"><i class="fa-solid fa-star"></i><span>4.9 reyting</span></div>
+            <div class="sticker s-3"><i class="fa-solid fa-motorcycle"></i><span>30 daqiqada yetkazish</span></div>
+          </div>
+        </div>
+      </section>
+      <div class="marquee-wrap">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>To'y oshi 68 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Shashlik 85 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Lag'mon 55 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Mastava 42 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Dimlama 78 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Chak-chak 36 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+          </div>
+          <div class="marquee-group">
+            <span>To'y oshi 68 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Shashlik 85 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Lag'mon 55 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Mastava 42 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Dimlama 78 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+            <span>Chak-chak 36 000</span><i class="fa-solid fa-fire-flame-curved"></i>
+          </div>
+        </div>
+      </div>
+      <section id="taomlar">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">01 / Taomlar</span>
+            <h2>Katalogdagi <span class="grad">issiq</span> <span class="outline">taomlar</span></h2>
+            <p>Har bir taom yangi mahsulotlardan, olov va bug'da an'anaviy usulda tayyorlanadi.</p>
+          </div>
+          <div class="filter-bar">
+            <button type="button" class="filter-btn" onclick="filterMenu('all')">Hammasi</button>
+            <button type="button" class="filter-btn" onclick="filterMenu('kabob')"><i class="fa-solid fa-drumstick-bite"></i> Kabob</button>
+            <button type="button" class="filter-btn" onclick="filterMenu('asosiy')"><i class="fa-solid fa-bowl-rice"></i> Asosiy</button>
+            <button type="button" class="filter-btn" onclick="filterMenu('shorva')"><i class="fa-solid fa-mug-hot"></i> Sho'rva</button>
+            <button type="button" class="filter-btn" onclick="filterMenu('shirin')"><i class="fa-solid fa-cookie-bite"></i> Shirin</button>
+          </div>
+          <div class="dish-grid">
+            <article class="dish-card" data-type="asosiy">
+              <div class="dish-media">
+                <img src="https://cdn.uza.uz/2026/04/14/14/12/Au84PaPRbej7nXy3vPv9nLuzT8QYQ9Lm_front.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Asosiy</span>
+              </div>
+              <div class="dish-body">
+                <h3>To'y oshi</h3>
+                <p>Mayin go'sht, sariq sabzi va devzira guruchidan qozonda damlangan an'anaviy osh.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 450 g</span>
+                  <span><i class="fa-solid fa-clock"></i> 25 daqiqa</span>
+                </div>
+                <div class="dish-price">68 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-1" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="To'y oshi" data-price="68000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="kabob">
+              <div class="dish-media">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaTcg3oEns5aBiI18TZEgIzhva3ZLTG0wMOe9q8vX1vA&s=10" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Kabob</span>
+              </div>
+              <div class="dish-body">
+                <h3>Qo'y shashlik</h3>
+                <p>Ziravorlar bilan marinadlangan qo'y go'shti bo'laklari cho'g'da sersuv qilib qovurilgan.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 300 g</span>
+                  <span><i class="fa-solid fa-clock"></i> 20 daqiqa</span>
+                </div>
+                <div class="dish-price">85 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-2" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Qo'y shashlik" data-price="85000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="kabob">
+              <div class="dish-media">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmCbhPi5rKXrpb9Lcd0Wb0HwUfCJNEhzyTj6IVmOENhg&s=10" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Kabob</span>
+              </div>
+              <div class="dish-body">
+                <h3>Tandir kabob</h3>
+                <p>Tandir ichida uzoq vaqt toblangan, yumshoq va xushbo'y go'sht bo'laklari.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 500 g</span>
+                  <span><i class="fa-solid fa-clock"></i> 40 daqiqa</span>
+                </div>
+                <div class="dish-price">120 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-3" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Tandir kabob" data-price="120000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="shorva">
+              <div class="dish-media">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDwyef91XwrVm1lj9oNcGqwfLxUePGYBXdZIbJ89PPoQ&s=10" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Sho'rva</span>
+              </div>
+              <div class="dish-body">
+                <h3>Mastava</h3>
+                <p>Guruch, sabzavotlar va qatiq bilan tortiladigan quyuq va to'yimli milliy sho'rva.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 400 ml</span>
+                  <span><i class="fa-solid fa-clock"></i> 15 daqiqa</span>
+                </div>
+                <div class="dish-price">42 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-4" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Mastava" data-price="42000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="asosiy">
+              <div class="dish-media">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxBhIKK-sLuCaMnj3IIUPW7486b1eEDoP53LS9RAJG3w&s=10" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Asosiy</span>
+              </div>
+              <div class="dish-body">
+                <h3>Lag'mon</h3>
+                <p>Qo'lda cho'zilgan xamir, boy sabzavotli qaylasi va qovurilgan go'sht bilan.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 420 g</span>
+                  <span><i class="fa-solid fa-clock"></i> 20 daqiqa</span>
+                </div>
+                <div class="dish-price">55 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-5" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Lag'mon" data-price="55000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="asosiy">
+              <div class="dish-media">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4-8oJAHWn62M7slBbTAAIamfmL4K3J32W9gD3J4uD6Q&s=10" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Asosiy</span>
+              </div>
+              <div class="dish-body">
+                <h3>Dimlama</h3>
+                <p>O'z sharbatida sekin dimlangan go'sht, karam, kartoshka va ko'katlar uyg'unligi.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 480 g</span>
+                  <span><i class="fa-solid fa-clock"></i> 35 daqiqa</span>
+                </div>
+                <div class="dish-price">78 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-6" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Dimlama" data-price="78000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="shorva">
+              <div class="dish-media">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXYaWnXtYfPZIaI8Q1yecuyDp39qbSLJhkTSmBkT1MRA&s=10" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Sho'rva</span>
+              </div>
+              <div class="dish-body">
+                <h3>Mohora shurva</h3>
+                <p>Tiniq va boy bulyonli, no'xat hamda mayda go'shtli an'anaviy shurva.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 400 ml</span>
+                  <span><i class="fa-solid fa-clock"></i> 18 daqiqa</span>
+                </div>
+                <div class="dish-price">48 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-7" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Mohora shurva" data-price="48000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+            <article class="dish-card" data-type="shirin">
+              <div class="dish-media">
+                <img src="https://i.ytimg.com/vi/MgkyHDfQizo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCeDmnGtqkcxHfYjgZdRdx5OyNwzA" alt="rasm" loading="lazy" onerror="this.remove()">
+                <span class="dish-cat">Shirin</span>
+              </div>
+              <div class="dish-body">
+                <h3>Asalli chak-chak</h3>
+                <p>Qarsildoq xamir bo'laklari tabiiy asal qiyomi va maydalangan yong'oq bilan.</p>
+                <div class="dish-meta">
+                  <span><i class="fa-solid fa-weight-hanging"></i> 200 g</span>
+                  <span><i class="fa-solid fa-clock"></i> 5 daqiqa</span>
+                </div>
+                <div class="dish-price">36 000 so'm</div>
+                <div class="dish-actions">
+                  <a href="#oyna-8" class="btn-ghost">Batafsil</a>
+                  <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Asalli chak-chak" data-price="36000">Buyurtmaga qo'shish</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="menyu">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">02 / Menyu</span>
+            <h2>To'liq <span class="grad">menyu</span> <span class="outline">varag'i</span></h2>
+            <p>Barcha bo'limlardagi taomlar va ichimliklar ro'yxati bitta sahifada.</p>
+          </div>
+          <div class="menu-sheet">
+            <i class="fa-solid fa-fire-flame-curved corner-icon c-tl"></i>
+            <i class="fa-solid fa-fire-flame-curved corner-icon c-tr"></i>
+            <i class="fa-solid fa-fire-flame-curved corner-icon c-bl"></i>
+            <i class="fa-solid fa-fire-flame-curved corner-icon c-br"></i>
+            <div class="menu-grid">
+              <div class="menu-block m-b1">
+                <h3><i class="fa-solid fa-drumstick-bite"></i> Kabob va shashlik</h3>
+                <ul class="menu-list">
+                  <li><span class="m-name">Qo'y shashlik</span><span class="m-dots"></span><span class="m-price">85 000</span></li>
+                  <li><span class="m-name">Tovuq shashlik</span><span class="m-dots"></span><span class="m-price">62 000</span></li>
+                  <li><span class="m-name">Jigar kabob</span><span class="m-dots"></span><span class="m-price">58 000</span></li>
+                  <li><span class="m-name">Lyulya kabob</span><span class="m-dots"></span><span class="m-price">70 000</span></li>
+                  <li><span class="m-name">Tandir kabob</span><span class="m-dots"></span><span class="m-price">120 000</span></li>
+                </ul>
+              </div>
+              <div class="menu-block m-b2">
+                <h3><i class="fa-solid fa-bowl-rice"></i> Osh va asosiy taomlar</h3>
+                <ul class="menu-list">
+                  <li><span class="m-name">To'y oshi</span><span class="m-dots"></span><span class="m-price">68 000</span></li>
+                  <li><span class="m-name">Lag'mon</span><span class="m-dots"></span><span class="m-price">55 000</span></li>
+                  <li><span class="m-name">Dimlama</span><span class="m-dots"></span><span class="m-price">78 000</span></li>
+                  <li><span class="m-name">Manti (5 dona)</span><span class="m-dots"></span><span class="m-price">46 000</span></li>
+                  <li><span class="m-name">Norin</span><span class="m-dots"></span><span class="m-price">60 000</span></li>
+                </ul>
+              </div>
+              <div class="menu-block m-b3">
+                <h3><i class="fa-solid fa-mug-hot"></i> Sho'rvalar</h3>
+                <ul class="menu-list">
+                  <li><span class="m-name">Mastava</span><span class="m-dots"></span><span class="m-price">42 000</span></li>
+                  <li><span class="m-name">Mohora shurva</span><span class="m-dots"></span><span class="m-price">48 000</span></li>
+                  <li><span class="m-name">Chuchvara shurva</span><span class="m-dots"></span><span class="m-price">45 000</span></li>
+                  <li><span class="m-name">Qaynatma sho'rva</span><span class="m-dots"></span><span class="m-price">50 000</span></li>
+                </ul>
+              </div>
+              <div class="menu-block m-b4">
+                <h3><i class="fa-solid fa-leaf"></i> Salat va gazaklar</h3>
+                <ul class="menu-list">
+                  <li><span class="m-name">Achichuk</span><span class="m-dots"></span><span class="m-price">24 000</span></li>
+                  <li><span class="m-name">Toshkent salat</span><span class="m-dots"></span><span class="m-price">38 000</span></li>
+                  <li><span class="m-name">Somsa (2 dona)</span><span class="m-dots"></span><span class="m-price">30 000</span></li>
+                  <li><span class="m-name">Qazi-karta assorti</span><span class="m-dots"></span><span class="m-price">95 000</span></li>
+                </ul>
+              </div>
+              <div class="menu-block m-b5">
+                <h3><i class="fa-solid fa-cookie-bite"></i> Shirinliklar va ichimliklar</h3>
+                <ul class="menu-list">
+                  <li><span class="m-name">Asalli chak-chak</span><span class="m-dots"></span><span class="m-price">36 000</span></li>
+                  <li><span class="m-name">Pishiriqli halva</span><span class="m-dots"></span><span class="m-price">32 000</span></li>
+                  <li><span class="m-name">Ko'k choy (choynak)</span><span class="m-dots"></span><span class="m-price">15 000</span></li>
+                  <li><span class="m-name">Qatiq ayron</span><span class="m-dots"></span><span class="m-price">14 000</span></li>
+                  <li><span class="m-name">Limonli muzli choy</span><span class="m-dots"></span><span class="m-price">22 000</span></li>
+                </ul>
+              </div>
+            </div>
+            <p class="menu-note">Narxlar so'mda ko'rsatilgan</p>
+          </div>
+        </div>
+      </section>
+      <section id="oshpazlar">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">03 / Oshpazlar</span>
+            <h2>Ustoz <span class="grad">oshpazlar</span> <span class="outline">jamoasi</span></h2>
+            <p>Har bir taom ortida ko'p yillik tajriba va an'analarga sadoqat turibdi.</p>
+          </div>
+          <div class="chef-grid">
+            <article class="chef-card">
+              <span class="chef-avatar"><span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span></span>
+              <h3>Rustam Qosimov</h3>
+              <p class="chef-role">Bosh oshpaz</p>
+              <div class="chef-stats">
+                <span>18 yil tajriba</span>
+                <span>Plov va tandir</span>
+                <span><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+            </article>
+            <article class="chef-card">
+              <span class="chef-avatar"><span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span></span>
+              <h3>Dilorom Ergasheva</h3>
+              <p class="chef-role">Konditer</p>
+              <div class="chef-stats">
+                <span>9 yil tajriba</span>
+                <span>Shirinliklar</span>
+                <span><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+            </article>
+            <article class="chef-card">
+              <span class="chef-avatar"><span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span></span>
+              <h3>Anvar Sultonov</h3>
+              <p class="chef-role">Kabob ustasi</p>
+              <div class="chef-stats">
+                <span>12 yil tajriba</span>
+                <span>Mangal</span>
+                <span><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+            </article>
+            <article class="chef-card">
+              <span class="chef-avatar"><span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span></span>
+              <h3>Shahlo Rahimova</h3>
+              <p class="chef-role">Milliy taomlar</p>
+              <div class="chef-stats">
+                <span>10 yil tajriba</span>
+                <span>Dimlama va sho'rva</span>
+                <span><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="afzalliklar">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">04 / Afzalliklar</span>
+            <h2>Nima uchun <span class="grad">Gulxan</span> <span class="outline">tanlanadi</span></h2>
+            <p>Sifat, tezlik va qulay muhit bir joyda mujassam.</p>
+          </div>
+          <div class="bento-grid">
+            <div class="bento-card b-a">
+              <div class="b-top">
+                <span class="pill">Asosiy yo'nalish</span>
+                <span class="b-num">25</span>
+              </div>
+              <h3>Tandirdan to'g'ridan-to'g'ri</h3>
+              <p>Har kuni yangi qizdirilgan tandir va mangallarda tayyorlangan taomlar dasturxonga issiq holda yetkaziladi.</p>
+              <div class="b-chips">
+                <span>Tandir</span>
+                <span>Mangal</span>
+                <span>Qozon</span>
+              </div>
+            </div>
+            <div class="bento-card b-b">
+              <i class="fa-solid fa-circle-check b-icon"></i>
+              <h3>Halol mahsulot</h3>
+              <p>Faqat tanlangan go'sht va yangi sabzavotlar ishlatiladi.</p>
+            </div>
+            <div class="bento-card b-c">
+              <i class="fa-solid fa-motorcycle b-icon"></i>
+              <h3>Tez yetkazish</h3>
+              <p>Issiqlikni saqlovchi qadoqlarda manzilgacha tez yetkazib beramiz.</p>
+            </div>
+            <div class="bento-card b-d">
+              <i class="fa-solid fa-chair b-icon"></i>
+              <h3>Keng zal</h3>
+              <p>Yorug' va shinam zalda do'stlar bilan maroqli hordiq chiqaring.</p>
+            </div>
+            <div class="bento-card b-e">
+              <i class="fa-solid fa-people-roof b-icon"></i>
+              <h3>Oilaviy xonalar</h3>
+              <p>Alohida tinch xonalar oilaviy kechalar uchun qulay.</p>
+            </div>
+            <div class="bento-card b-f">
+              <div class="f-item">
+                <strong>25+ taom</strong>
+                <span>Doimiy menyu</span>
+              </div>
+              <div class="f-item">
+                <strong>12 yillik tajriba</strong>
+                <span>Ustoz oshpazlar</span>
+              </div>
+              <div class="f-item">
+                <strong>4.9 o'rtacha reyting</strong>
+                <span>Mehmonlar fikri</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="jarayon">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">05 / Jarayon</span>
+            <h2>Buyurtma <span class="grad">yetkazish</span> <span class="outline">bosqichlari</span></h2>
+            <p>Buyurtmangiz qabul qilingandan topshirilguncha har bosqich aniq tartibda bajariladi.</p>
+          </div>
+          <div class="steps-wrap">
+            <div class="step-row left">
+              <div class="step-card">
+                <span class="step-num"><i class="fa-solid fa-clipboard-check"></i> 01</span>
+                <h3>Buyurtma qabul qilindi</h3>
+                <p>Buyurtmangiz ro'yxatga olinadi va oshxonaga uzatiladi.</p>
+              </div>
+            </div>
+            <div class="step-curve curve-r"></div>
+            <div class="step-row right">
+              <div class="step-card">
+                <span class="step-num"><i class="fa-solid fa-fire-burner"></i> 02</span>
+                <h3>Buyurtma tayyorlanmoqda</h3>
+                <p>Oshpazlar taomni yangi mahsulotlardan olovda tayyorlaydi.</p>
+              </div>
+            </div>
+            <div class="step-curve curve-l"></div>
+            <div class="step-row left">
+              <div class="step-card">
+                <span class="step-num"><i class="fa-solid fa-box-open"></i> 03</span>
+                <h3>Kuryerga topshirildi</h3>
+                <p>Issiq taom maxsus qadoqqa joylanib kuryerga beriladi.</p>
+              </div>
+            </div>
+            <div class="step-curve curve-r"></div>
+            <div class="step-row right">
+              <div class="step-card">
+                <span class="step-num"><i class="fa-solid fa-motorcycle"></i> 04</span>
+                <h3>Manzilga yetkazilmoqda</h3>
+                <p>Kuryer ko'rsatilgan manzil tomon yo'lga chiqadi.</p>
+              </div>
+            </div>
+            <div class="step-curve curve-l"></div>
+            <div class="step-row left">
+              <div class="step-card">
+                <span class="step-num"><i class="fa-solid fa-house-circle-check"></i> 05</span>
+                <h3>Buyurtma topshirildi</h3>
+                <p>Issiq taomlar sizga sog'-salomat topshiriladi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="fikrlar">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">06 / Fikrlar</span>
+            <h2>Mehmonlar <span class="grad">samimiy</span> <span class="outline">fikrlari</span></h2>
+            <p>Restoranimiz va yetkazib berish xizmatimiz haqida mehmonlar bildirgan taassurotlar.</p>
+          </div>
+          <div class="reviews-viewport">
+            <div class="reviews-tracker">
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Madina Karimova</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>To'y oshi va asalli chak-chak juda mazali chiqdi, oilaviy kechamiz a'lo o'tdi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Jasur Tursunov</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Qo'y shashlik va tandir kabob issiq holda keldi, go'shti yumshoq va ziravorlari me'yorida.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Nodira Abdullayeva</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Oilaviy xona juda shinam, mastava va dimlama uy taomlarini eslatadi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Bobur Olimov</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Yetkazib berish tezkor, lag'mon va mohora shurva vaqtida yetib keldi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Madina Karimova</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>To'y oshi va asalli chak-chak juda mazali chiqdi, oilaviy kechamiz a'lo o'tdi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Jasur Tursunov</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Qo'y shashlik va tandir kabob issiq holda keldi, go'shti yumshoq va ziravorlari me'yorida.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Nodira Abdullayeva</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Oilaviy xona juda shinam, mastava va dimlama uy taomlarini eslatadi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Bobur Olimov</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Yetkazib berish tezkor, lag'mon va mohora shurva vaqtida yetib keldi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam01.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Madina Karimova</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>To'y oshi va asalli chak-chak juda mazali chiqdi, oilaviy kechamiz a'lo o'tdi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam02.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Jasur Tursunov</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Qo'y shashlik va tandir kabob issiq holda keldi, go'shti yumshoq va ziravorlari me'yorida.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam03.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Nodira Abdullayeva</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Oilaviy xona juda shinam, mastava va dimlama uy taomlarini eslatadi.</p>
+              </article>
+              <article class="review-card">
+                <div class="review-head">
+                  <span class="avatar-wrap"><img class="avatar" src="imgs/odam04.jpg" alt="rasm" loading="lazy" onerror="this.remove()"></span>
+                  <div>
+                    <h3>Bobur Olimov</h3>
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                  </div>
+                </div>
+                <p>Yetkazib berish tezkor, lag'mon va mohora shurva vaqtida yetib keldi.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="bron">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">07 / Stol band qilish</span>
+            <h2>Oldindan <span class="grad">joy</span> <span class="outline">band qiling</span></h2>
+            <p>O'zingizga mos vaqt va zalni tanlab, stolni tezda band qiling.</p>
+          </div>
+          <div class="bron-grid">
+            <form class="bron-form" onsubmit="showMessage('Stolingiz band qilindi, tasdiqlash uchun bog\'lanamiz', 'success'); this.reset(); return false;">
+              <div class="form-row">
+                <label>
+                  <span>Ismingiz</span>
+                  <input type="text" required placeholder="Ismingiz">
+                </label>
+                <label>
+                  <span>Telefon</span>
+                  <input type="number" required placeholder="+998 90 123 45 67">
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  <span>Sana</span>
+                  <input type="date" required>
+                </label>
+                <label>
+                  <span>Vaqt</span>
+                  <input type="time" required>
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  <span>Mehmonlar soni</span>
+                  <select>
+                    <option value="1">1 mehmon</option>
+                    <option value="2">2 mehmon</option>
+                    <option value="3">3 mehmon</option>
+                    <option value="4">4 mehmon</option>
+                    <option value="5">5 mehmon</option>
+                    <option value="6">6 mehmon</option>
+                    <option value="7">7 mehmon</option>
+                    <option value="8">8 mehmon</option>
+                    <option value="9">9 mehmon</option>
+                    <option value="10">10 mehmon</option>
+                    <option value="11">11 mehmon</option>
+                    <option value="12">12 mehmon+</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Zal turi</span>
+                  <select>
+                    <option value="Umumiy zal">Umumiy zal</option>
+                    <option value="Oilaviy xona">Oilaviy xona</option>
+                    <option value="Ochiq terrasa">Ochiq terrasa</option>
+                  </select>
+                </label>
+              </div>
+              <label>
+                <span>Izoh</span>
+                <textarea rows="4" placeholder="Qo'shimcha istaklar"></textarea>
+              </label>
+              <button type="submit" class="btn-primary">Stolni band qilish</button>
+            </form>
+            <div class="bron-info">
+              <h3>Ish vaqti va zallar</h3>
+              <p class="bron-hours"><i class="fa-solid fa-clock"></i> Har kuni: 10:00 - 23:00</p>
+              <div class="hall-list">
+                <div class="hall-item">
+                  <i class="fa-solid fa-chair"></i>
+                  <div>
+                    <h4>Umumiy zal</h4>
+                    <p>Kundalik uchrashuvlar va do'stona davralar uchun yorug' maydon.</p>
+                  </div>
+                </div>
+                <div class="hall-item">
+                  <i class="fa-solid fa-people-roof"></i>
+                  <div>
+                    <h4>Oilaviy xonalar</h4>
+                    <p>Alohida tinch muhitga ega xonalar oilaviy tushlik va kechalar uchun.</p>
+                  </div>
+                </div>
+                <div class="hall-item">
+                  <i class="fa-solid fa-fire-burner"></i>
+                  <div>
+                    <h4>Ochiq terrasa</h4>
+                    <p>Kechki salqinda ochiq havoda dam olish uchun qulay hudud.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="aloqa">
+        <div class="container">
+          <div class="section-head">
+            <span class="pill">08 / Aloqa</span>
+            <h2>Bog'lanish va <span class="grad">ko'p</span> <span class="outline">savollar</span></h2>
+            <p>Manzilimiz, aloqa ma'lumotlari va xizmatlarimiz haqidagi javoblar.</p>
+          </div>
+          <div class="aloqa-grid">
+            <div class="contact-cards">
+              <div class="contact-card">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <h3>Telefon</h3>
+                  <p>+998 90 555 24 18</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>aloqa@gulxan-restoran.uz</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <h3>Manzil</h3>
+                  <p>Bobur shoh ko'chasi, 48-uy, Namangan</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Namangan+Bobur+shoh+kochasi+48" target="_blank" rel="noopener" class="map-link">Xaritada ochish</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="fa-solid fa-clock"></i>
+                <div>
+                  <h3>Ish vaqti</h3>
+                  <p>Dushanba - Yakshanba: 10:00 - 23:00</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-box">
+              <details name="faq">
+                <summary><span>Stolni band qilishni bekor qilish yoki vaqtini o'zgartirish mumkinmi?</span><i class="fa-solid fa-chevron-down"></i></summary>
+                <p>Ha, belgilangan vaqtdan kamida ikki soat oldin telefon orqali xabar bersangiz, bronni o'zgartirish yoki bekor qilish mumkin.</p>
+              </details>
+              <details name="faq">
+                <summary><span>Yetkazib berish qaysi hududlarga amalga oshiriladi?</span><i class="fa-solid fa-chevron-down"></i></summary>
+                <p>Shahar ichidagi barcha mahallalar va yaqin atrofdagi hududlarga kuryerlik orqali yetkazib beramiz.</p>
+              </details>
+              <details name="faq">
+                <summary><span>Restorandagi taomlar halolmi?</span><i class="fa-solid fa-chevron-down"></i></summary>
+                <p>Ha, barcha go'sht va oziq-ovqat mahsulotlari halol standartlariga mos holda tanlanadi va tayyorlanadi.</p>
+              </details>
+              <details name="faq">
+                <summary><span>Kichik mehmonlar uchun bolalar menyusi yoki qulay sharoit bormi?</span><i class="fa-solid fa-chevron-down"></i></summary>
+                <p>Oilaviy xonalarimiz tinch va qulay bo'lib, bolalar uchun yumshoq go'shtli taomlar, sho'rvalar va shirinliklar mavjud.</p>
+              </details>
+              <details name="faq">
+                <summary><span>Katta davra yoki oilaviy marosim uchun oldindan buyurtma berish mumkinmi?</span><i class="fa-solid fa-chevron-down"></i></summary>
+                <p>Ha, katta davra va maxsus tadbirlar uchun oshpazlarimiz bilan kelishgan holda oldindan buyurtma rasmiylashtiriladi.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <aside id="cart">
+      <div class="cart-head">
+        <h2>Buyurtmangiz</h2>
+        <button type="button" class="close-btn" onclick="toggleMenu('cart')"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cart-total-box">
+        <span>Jami:</span>
+        <b id="cartTotal">0 so'm</b>
+      </div>
+      <p class="cart-note">Buyurtmangiz bo'yicha operator siz bilan bog'lanadi.</p>
+      <button type="button" class="btn-primary cart-submit" onclick="orderNow()">Buyurtma berish</button>
+    </aside>
+    <div id="overlay" onclick="toggleMenu('cart')"></div>
+    <footer>
+      <div class="embers" aria-hidden="true">
+        <span class="ember footer-ember" style="--x: 10%; --s: 5px; --d: 7s; --t: -1s;"></span>
+        <span class="ember footer-ember" style="--x: 26%; --s: 4px; --d: 8s; --t: -3s;"></span>
+        <span class="ember footer-ember" style="--x: 42%; --s: 6px; --d: 9s; --t: -5s;"></span>
+        <span class="ember footer-ember" style="--x: 58%; --s: 4px; --d: 7s; --t: -2s;"></span>
+        <span class="ember footer-ember" style="--x: 74%; --s: 5px; --d: 10s; --t: -6s;"></span>
+        <span class="ember footer-ember" style="--x: 90%; --s: 4px; --d: 8s; --t: -4s;"></span>
+      </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#hero" class="logo"><i class="fa-solid fa-fire-flame-curved"></i><span>Gulxan</span></a>
+            <p>Yonib turgan gulxan va issiq davra an'anasini zamonaviy restoranda davom ettiramiz.</p>
+          </div>
+          <div class="footer-col">
+            <h3>Navigatsiya</h3>
+            <a href="#taomlar">Taomlar</a>
+            <a href="#menyu">Menyu</a>
+            <a href="#oshpazlar">Oshpazlar</a>
+            <a href="#fikrlar">Fikrlar</a>
+          </div>
+          <div class="footer-col">
+            <h3>Yordam</h3>
+            <a href="#afzalliklar">Afzalliklar</a>
+            <a href="#jarayon">Jarayon</a>
+            <a href="#bron">Stol band qilish</a>
+            <a href="#aloqa">Savollar</a>
+          </div>
+          <div class="footer-col">
+            <h3>Aloqa</h3>
+            <p>+998 90 555 24 18</p>
+            <p>aloqa@gulxan-restoran.uz</p>
+            <p>Bobur shoh ko'chasi, 48-uy, Namangan</p>
+            <div class="socials">
+              <a href="#aloqa" aria-label="rasm"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#aloqa" aria-label="rasm"><i class="fa-brands fa-telegram"></i></a>
+              <a href="#aloqa" aria-label="rasm"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#aloqa" aria-label="rasm"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Gulxan</span>
+        </div>
+      </div>
+    </footer>
+    <div id="oyna-1" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom01.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>To'y oshi</h3>
+          <div class="modal-price">68 000 so'm</div>
+          <p>Mayin go'sht, sariq sabzi va devzira guruchidan qozonda damlangan an'anaviy osh.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 450 g</span>
+            <span><i class="fa-solid fa-clock"></i> 25 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Asosiy</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="To'y oshi" data-price="68000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-2" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom02.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Qo'y shashlik</h3>
+          <div class="modal-price">85 000 so'm</div>
+          <p>Ziravorlar bilan marinadlangan qo'y go'shti bo'laklari cho'g'da sersuv qilib qovurilgan.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 300 g</span>
+            <span><i class="fa-solid fa-clock"></i> 20 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Kabob</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Qo'y shashlik" data-price="85000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-3" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom03.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Tandir kabob</h3>
+          <div class="modal-price">120 000 so'm</div>
+          <p>Tandir ichida uzoq vaqt toblangan, yumshoq va xushbo'y go'sht bo'laklari.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 500 g</span>
+            <span><i class="fa-solid fa-clock"></i> 40 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Kabob</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Tandir kabob" data-price="120000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-4" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom04.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Mastava</h3>
+          <div class="modal-price">42 000 so'm</div>
+          <p>Guruch, sabzavotlar va qatiq bilan tortiladigan quyuq va to'yimli milliy sho'rva.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 400 ml</span>
+            <span><i class="fa-solid fa-clock"></i> 15 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Sho'rva</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Mastava" data-price="42000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-5" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom05.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Lag'mon</h3>
+          <div class="modal-price">55 000 so'm</div>
+          <p>Qo'lda cho'zilgan xamir, boy sabzavotli qaylasi va qovurilgan go'sht bilan.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 420 g</span>
+            <span><i class="fa-solid fa-clock"></i> 20 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Asosiy</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Lag'mon" data-price="55000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-6" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom06.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Dimlama</h3>
+          <div class="modal-price">78 000 so'm</div>
+          <p>O'z sharbatida sekin dimlangan go'sht, karam, kartoshka va ko'katlar uyg'unligi.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 480 g</span>
+            <span><i class="fa-solid fa-clock"></i> 35 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Asosiy</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Dimlama" data-price="78000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-7" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom07.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Mohora shurva</h3>
+          <div class="modal-price">48 000 so'm</div>
+          <p>Tiniq va boy bulyonli, no'xat hamda mayda go'shtli an'anaviy shurva.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 400 ml</span>
+            <span><i class="fa-solid fa-clock"></i> 18 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Sho'rva</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Mohora shurva" data-price="48000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="oyna-8" class="modal">
+      <div class="modal-box">
+        <div class="modal-media">
+          <img src="imgs/taom08.jpg" alt="rasm" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="modal-content">
+          <h3>Asalli chak-chak</h3>
+          <div class="modal-price">36 000 so'm</div>
+          <p>Qarsildoq xamir bo'laklari tabiiy asal qiyomi va maydalangan yong'oq bilan.</p>
+          <div class="modal-chips">
+            <span><i class="fa-solid fa-weight-hanging"></i> 200 g</span>
+            <span><i class="fa-solid fa-clock"></i> 5 daqiqa</span>
+            <span><i class="fa-solid fa-utensils"></i> Shirin</span>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-primary" onclick="addDish(this)" data-name="Asalli chak-chak" data-price="36000">Buyurtmaga qo'shish</button>
+            <a href="#taomlar" class="btn-ghost">Yopish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="notes"></div>
+    <script src="main.js"></script>
+  </body>
+</html>
